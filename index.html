@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <script src="https://kit.fontawesome.com/7edca14a1d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="https://igorportyanko.github.io/Homework_manager">
+                <img src="./img/javascript.webp" alt="Logo">
+            </a>
+        </div>
+        <h1>JavaScript</h1>
+    </header>
+    <div class="container">
+        <main class="main">
+
+            <div class="shopping">
+                <div class="shopping__header">
+                    <h3 class="shopping__title">Список покупок</h3>
+                </div>
+
+                <div class="shopping__main">
+                    <button class="new-btn">Додати товар</button>
+                    <div class="add none">
+                        <input type="text" class="add__input add-name" placeholder="Назва товару">
+                        <input type="number" class="add__input add-price" placeholder="Ціна за одиницю">
+                        <input type="number" class="add__input add-num" placeholder="Кількість одиниць">
+                        <select name="units" class="add-units">
+                            <option value="шт">шт</option>
+                            <option value="кг">кг</option>
+                        </select>
+                        
+                        <div class="add__buttons">
+                            <button class="btn add-btn">Додати</button>
+                            <button class="btn close-btn">Закрити</button>
+                        </div>
+                    </div>
+                    <ul class="shopping__list">
+                        
+                    </ul>
+                </div>
+
+                <div class="shopping__footer">
+                    <p class="result all-result">Сума 400грн</p>
+                    <p class="result buy-result">Потрачено 230грн</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
